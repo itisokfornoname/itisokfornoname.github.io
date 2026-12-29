@@ -1,3 +1,4 @@
+[Home](/) | [About](/about.html) | [Projects](/projects.html)
 <style>
   html, body, .markdown-body {
     background-color: #000000 !important;
