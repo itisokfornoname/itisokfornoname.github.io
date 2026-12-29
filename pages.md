@@ -30,8 +30,8 @@ Here is a list of every page on this site:
 
 <ul>
 {% for p in site.pages %}
-  {% if p.url contains '.html' or p.url == '/' %}
-    <li><a href="{{ p.url }}">{{ p.title | default: p.name }}</a></li>
+  {% if p.name contains '.md' and p.name != 'pages.md' %}
+    <li><a href="{{ p.url | relative_url }}">{{ p.title | default: p.name }}</a></li>
   {% endif %}
 {% endfor %}
 </ul>
