@@ -1,5 +1,10 @@
+---
+layout: default
+title: MicrostateDex Remastered - Terms of Service and Rules
+---
+
 <style>
-  header, .page-header, .markdown-body > h1:first-child, .markdown-body > h2:nth-child(2), .markdown-body > p:nth-child(3) {
+  header, .page-header, .markdown-body > h1:first-child {
     display: none !important;
   }
   html, body {
@@ -22,6 +27,7 @@
   a { color: #58a6ff !important; }
   h1, h2 { border-bottom-color: #333333 !important; }
 </style>
+
 
 # MicrostateDex Remastered Discord Bot - Terms of Service and Rules
 
