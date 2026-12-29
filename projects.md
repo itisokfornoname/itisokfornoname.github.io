@@ -28,9 +28,21 @@
 # Projects
 Here is a list of things I'm working on.
 
-## Project 1
-* **What it is:** A short description of your project, bot, or game.
-* **Link:** [View on GitHub](https://github.com)
+## Project 1 - MicrostateDex: Remastered
+* **What it is:** MicrostateDex: Remastered is a spinoff of BallsDex, centered around Microstates.
 
-## Project 2
-* **What it is:** Coming soon!
+## Project 2 - TribesDex: Remastered
+* **What it is:** TribesDex: Remastered is a spinoff of BallsDex, centered around Tribes.
+
+## Project 3 - Arras.ioDex
+* **What it is:** Arras.ioDex is a spinoff of BallsDex, centered around the game Arras.io. It is the most advanced and complex of the three.
+
+## Project 4 - Achievement-BD (Upgraded)
+* **What it is:** Achievement-BD is a modified version of the original that functions and works properly.
+* **Link:** [View on GitHub](https://github.com/itisokfornoname/Achievement-BD)
+
+## Project 5 - MicrostateDex: Remastered Wiki
+* **What it is:** MicrostateDex: Remastered Wiki is a Wikipedia for the two dexes, MicrostateDex: Remastered and TribesDex: Remastered!
+* **Link:** https://microstatedexremastered.miraheze.org
+
+## More Projects Soon!
