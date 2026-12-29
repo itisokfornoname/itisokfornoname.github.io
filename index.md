@@ -1,4 +1,9 @@
 <style>
+  /* Hides the default GitHub repo header and "View on GitHub" bar */
+  header, .page-header, .markdown-body > h1:first-child, .markdown-body > h2:nth-child(2), .markdown-body > p:nth-child(3) {
+    display: none !important;
+  }
+
   html, body {
     background-color: #000000 !important;
     color: #ffffff !important;
@@ -7,6 +12,7 @@
     min-height: 100vh !important;
     width: 100% !important;
   }
+
   .markdown-body {
     background-color: #000000 !important;
     color: #ffffff !important;
@@ -16,13 +22,11 @@
     min-height: 100vh !important;
     box-sizing: border-box !important;
   }
-  /* Hides the extra repository title bar at the top */
-  .markdown-body > h1:first-child a[href="https://github.io"] {
-    display: none !important;
-  }
+
   a {
     color: #58a6ff !important;
   }
+
   h1, h2 {
     border-bottom-color: #333333 !important;
   }
