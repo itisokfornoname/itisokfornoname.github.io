@@ -1,4 +1,3 @@
-[Home](/) | [About](/about.html) | [Projects](/projects.html)
 <style>
   html, body, .markdown-body {
     background-color: #000000 !important;
@@ -11,6 +10,8 @@
     border-bottom-color: #333333 !important;
   }
 </style>
+
+[Home](/) | [About](/about.html) | [Projects](/projects.html)
 
 # Website
 We AE bucket
