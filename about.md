@@ -26,11 +26,13 @@
 [Home](/) | [About](/about.html) | [Projects](/projects.html) | [Pages](/pages.html)
 
 # About
-Hi! Welcome to my website. 
+Hi! Welcome to my website, dear viewer! Here, you can view any helpful links, such as the Terms of Service and Privacy Policies for MicrostateDex: Remastered, TribesDex: Remastered, and Arras.ioDex! You can also hear about what I am working on!
 
 ## What I Do
-* Add a quick bullet about your hobbies, games, or coding projects.
-* Share what this site is for.
+* I am a coder, artist, and the Frontman of all operations regarding my three Discord dexes!
+* This website serves as the portal for all information regarding me, my discord bots, and the MicrostateDex: Remastered Miraheze Wiki!
 
 ## Contact / Links
 * **GitHub:** [itisokfornoname](https://github.com)
+* **Discord:** itisokfornoname
+* **Discord Server:** https://discord.gg/cbcNKTDZvC
