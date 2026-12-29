@@ -32,7 +32,7 @@
   }
 </style>
 
-[Home](/) | [About](/about.html) | [Projects](/projects.html)
+[Home](/) | [About](/about.html) | [Projects](/projects.html) | [Pages](/pages.html)
 
 # Website
 We AE bucket
