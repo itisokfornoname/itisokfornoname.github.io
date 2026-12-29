@@ -1,3 +1,7 @@
+---
+title: All Pages
+---
+
 <style>
   header, .page-header, .markdown-body > h1:first-child, .markdown-body > h2:nth-child(2), .markdown-body > p:nth-child(3) {
     display: none !important;
@@ -31,7 +35,7 @@ Here is a list of every page on this site:
 <ul>
 {% for p in site.pages %}
   {% if p.name contains '.md' and p.name != 'pages.md' %}
-    <li><a href="{{ p.url | relative_url }}">{{ p.title | default: p.name }}</a></li>
+    <li><a href="{{ p.url | relative_url }}">{{ p.title | default: p.name | remove: '.md' }}</a></li>
   {% endif %}
 {% endfor %}
 </ul>
