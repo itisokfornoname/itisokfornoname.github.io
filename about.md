@@ -35,4 +35,4 @@ Hi! Welcome to my website, dear viewer! Here, you can view any helpful links, su
 ## Contact / Links
 * **GitHub:** [itisokfornoname](https://github.com)
 * **Discord:** itisokfornoname
-* **Discord Server:** https://discord.gg/cbcNKTDZvC
+* **Discord Server:** [Join Here!](https://discord.gg/cbcNKTDZvC)
