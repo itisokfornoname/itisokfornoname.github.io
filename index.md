@@ -34,5 +34,5 @@
 
 [Home](/) | [About](/about.html) | [Projects](/projects.html) | [Pages](/pages.html)
 
-# Website
-We AE bucket
+# Information:
+Here, you will find all relevant information about projects I am currently working on. Visit the other pages for more information!
