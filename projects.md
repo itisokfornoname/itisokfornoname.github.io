@@ -43,6 +43,6 @@ Here is a list of things I'm working on.
 
 ## Project 5 - MicrostateDex: Remastered Wiki
 * **What it is:** MicrostateDex: Remastered Wiki is a Wikipedia for the two dexes, MicrostateDex: Remastered and TribesDex: Remastered!
-* **Link:** https://microstatedexremastered.miraheze.org
+* **Link:** [Click Here!](https://microstatedexremastered.miraheze.org)
 
 ## More Projects Soon!
