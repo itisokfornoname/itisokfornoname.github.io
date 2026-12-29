@@ -47,7 +47,7 @@ Welcome to MicrostateDex Remastered, the Microstate-centered spinoff of Ballsdex
 
 The code of MicrostateDex Remastered is privated. MicrostateDex Remastered is owned by the BallsDex team and maintained by them, with the MicrostateDex Remastered team being in direct, joint operation with them. This bot is hosted with help of the BallsDex team. This bot is kept online through BallsDex's patreon subscription.
 
-<details>
+<details markdown="1">
   
 ## BallsDex's MIT Licence:
 
@@ -101,8 +101,8 @@ MicrostateDex Remastered allows you to catch, collect, and trade virtual Microst
 
 ## **4. User Conduct:**
 
-<details>
-
+<details markdown="1">
+  
 <summary>User Conduct</summary>
 
 ##### **4 1/7. Cheating and Unfair Advantage**
@@ -145,8 +145,8 @@ MicrostateDex Remastered allows you to catch, collect, and trade virtual Microst
 
 ### **5. Trading Guidelines:**
 
-<details>
-
+<details markdown="1">
+  
 <summary>Trading Guidelines</summary>
 
 #### **5 1/5. Finality of Trades and Donations:**
@@ -195,8 +195,8 @@ A more detailed privacy policy that details what data is collected is available 
 
 ## **7. Moderation:**
 
-<details>
-
+<details markdown="1">
+  
 <summary>Moderation</summary>
 
 #### **7 1/4. Authority of Bot Administrators and Moderators:**
@@ -266,8 +266,8 @@ A more detailed privacy policy that details what data is collected is available 
 
 ## **11. MicrostateDex Remastered Team and Their Roles:**
 
-<details>
-
+<details markdown="1">
+  
 <summary>MicrostateDex Remastered Team and Their Roles</summary>
 
 ### **11 1/7. Core Developer Team:**
