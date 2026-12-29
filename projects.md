@@ -23,7 +23,7 @@
   h1, h2 { border-bottom-color: #333333 !important; }
 </style>
 
-[Home](/) | [About](/about.html) | [Projects](/projects.html)
+[Home](/) | [About](/about.html) | [Projects](/projects.html) | [Pages](/pages.html)
 
 # Projects
 Here is a list of things I'm working on.
